@@ -11,7 +11,6 @@
 
 ## Diagrama de Contexto
 
-![Diagrama de Contexto]
 <img width="719" height="519" alt="{FA8FBA5B-D1DC-4EEE-B0DF-ED45E80DF10E}" src="https://github.com/user-attachments/assets/f788608c-2a31-41bf-920e-fdf55d54af1e" />
 
 
