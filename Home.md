@@ -2,7 +2,7 @@
 
 Los elementos trabajados son los siguientes:
 
-- [Objetivos y criterios de éxito](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF.wiki.git)
+- https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF.wiki.git
 - [Actores relevantes y Diagrama de contexto](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF.wiki.git)
 - [Modelo de dominio](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF.wiki.git)
 - [Diagramas de secuencias](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF.wiki.git)
