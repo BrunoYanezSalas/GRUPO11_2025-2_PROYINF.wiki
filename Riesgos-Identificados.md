@@ -1,8 +1,4 @@
-# Riesgos Identificados – Proyecto Plataforma PAES SIP
-
-Este documento presenta los **riesgos identificados** en el proyecto, su impacto, probabilidad de ocurrencia y medidas de mitigación.  
-El análisis sigue la recomendación de ordenar los riesgos según su **exposición** (Impacto × Probabilidad).  
-
+# Riesgos Identificados – Proyecto Plataforma PAES SIP 
 ---
 
 ## Riesgos Identificados
