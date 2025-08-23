@@ -7,5 +7,5 @@ Los elementos trabajados son los siguientes:
 - [Modelo de dominio](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Modelo-de-dominio)
 - [Diagramas de secuencias](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Diagramas-de-secuencias)
 - [Servicios](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Servicios)
-- [Resultados Finales (A&DS)](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF.wiki.git)
-- [SEMAT](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF.wiki.git)
+- [Resultados Finales (A&DS)](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Resultados-Finales-(A&DS))
+- [SEMAT](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/SEMAT)
