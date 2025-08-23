@@ -121,7 +121,7 @@ Este documento aplica el marco **SEMAT Essence Kernel** al proyecto universitari
 - **Posible estado SEMAT**: **Iniciado → En uso parcial**.  
   El equipo alcanzó un estado inicial de trabajo colaborativo con ciertas prácticas ágiles, pero no consolidó un método formal de gestión.  
 
-- **Acciones recomendadas para el próximo semestre**:  
+- **Acciones que buscamos hacer**:  
   - Implementar un **tablero Kanban** en GitHub Projects o Trello, con columnas “Por hacer / En progreso / Hecho”.  
   - Establecer **sprints semanales** de una semana con reuniones de seguimiento cortas (10 minutos) vía Discord.  
   - Documentar en un backlog las **historias de usuario y requisitos priorizados**.  
