@@ -105,7 +105,7 @@ Este documento aplica el marco **SEMAT Essence Kernel** al proyecto universitari
 
 ---
 
-#7. Modo de Trabajo
+# 7. Modo de Trabajo
 
 Metodología usada:
 El equipo no aplicó formalmente una metodología completa como Scrum o Cascada. Sin embargo, se adoptaron prácticas ágiles básicas, principalmente:
