@@ -33,7 +33,7 @@
 
 ---
 
-## ✅ Conclusión
+## Conclusión
 
 El equipo prioriza los Alphas **Modo de Trabajo** y **Software System**, porque:  
 - Un **modo de trabajo estructurado y ligero** permitirá coordinarse mejor, reducir retrasos y mantener el ritmo de avance.  
