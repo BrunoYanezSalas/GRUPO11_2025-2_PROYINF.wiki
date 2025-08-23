@@ -11,7 +11,7 @@
 
 ## Diagrama de Contexto
 
-![Diagrama de Contexto](ruta/a/tu/imagen.png)
+![Diagrama de Contexto](<img width="719" height="519" alt="{FA8FBA5B-D1DC-4EEE-B0DF-ED45E80DF10E}" src="https://github.com/user-attachments/assets/a0868624-8d25-4b96-ac3f-1583ea3fae61" />)
 
 - **El Estudiante** interactúa con la **Plataforma PAES** para rendir ensayos y revisar resultados.
 - **El Docente** accede a la plataforma para crear ensayos, ver avances y generar informes.
