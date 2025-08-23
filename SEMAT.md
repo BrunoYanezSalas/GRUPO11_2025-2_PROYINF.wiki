@@ -105,17 +105,35 @@ Este documento aplica el marco **SEMAT Essence Kernel** al proyecto universitari
 
 ---
 
-# 7. Modo de Trabajo
+#7. Modo de Trabajo
 
-- **Metodología usada**: No especificada en la información actual.
+Metodología usada:
+El equipo no aplicó formalmente una metodología completa como Scrum o Cascada. Sin embargo, se adoptaron prácticas ágiles básicas, principalmente:
 
-- **Estado actual**:
-  - Se sabe que hubo **flujo de trabajo desincronizado** y problemas de coordinación.
-  - **ESPECIFICAR** si se aplicó alguna metodología formal (Scrum, Kanban, cascada, etc.).
+Comunicación y coordinación vía Discord (mensajes y reuniones rápidas).
 
-- **Posible estado SEMAT**: Iniciado.
+Control de versiones con GitHub para seguimiento de cambios en el código.
 
-**INFORMACIÓN IMPORTANTE QUE FALTA**: se requiere precisar si el equipo utilizó alguna metodología o práctica de gestión (ej. reuniones de seguimiento, backlog, tableros de tareas, etc.).
+Uso de un backlog informal de tareas compartido en notas y mensajes, sin un tablero visual estructurado.
+
+Estado actual:
+
+El flujo de trabajo presentó desincronización debido a la falta de un tablero de gestión y a la carga académica individual.
+
+La comunicación fue constante, pero se evidenciaron problemas en la distribución clara de responsabilidades y en la trazabilidad de tareas.
+
+No hubo revisiones semanales formales, aunque se realizaron ajustes ad hoc en reuniones espontáneas por Discord.
+
+Posible estado SEMAT: Iniciado → En uso parcial.
+El equipo alcanzó un estado inicial de trabajo colaborativo con ciertas prácticas ágiles, pero no consolidó un método formal de gestión.
+
+Acciones recomendadas para el próximo semestre:
+
+Implementar un tablero Kanban en GitHub Projects o Trello, con columnas “Por hacer / En progreso / Hecho”.
+
+Establecer sprints semanales de una semana con reuniones de seguimiento cortas (10 minutos) vía Discord.
+
+Documentar en un backlog las historias de usuario y requisitos priorizados.
 
 ---
 
