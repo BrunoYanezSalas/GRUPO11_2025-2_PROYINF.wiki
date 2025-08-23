@@ -80,7 +80,3 @@ El análisis sigue la recomendación de ordenar los riesgos según su **exposici
 | Escasa validación pedagógica               | Aceptación del producto       | Medio   | Baja         | **Bajo**   | Prueba piloto con un curso de la red SIP    | Activo – No mitigado    |
 
 ---
-
-✅ Con esto tienes una **página clara y académica de riesgos**, con análisis, mitigación y tabla ordenada por exposición.  
-
-¿Quieres que también te arme un **diagrama de riesgos en Mermaid** (con colores según nivel de exposición) para que se vea más visual en el README?
