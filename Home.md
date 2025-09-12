@@ -10,5 +10,6 @@ Los elementos trabajados son los siguientes:
 - [Resultados Finales (A&DS)](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Resultados-Finales-(A&DS))
 - [SEMAT](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/SEMAT)
 - [Riesgos Identificados](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Riesgos-Identificados)
-- [Alphas-Prioritarios](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Alphas-Prioritarios)
-- [Nuevos Objetivos y criterios de éxito](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Nuevos-Objetivos-y-criterios-de-éxito)
+- [Alphas Prioritarios](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Alphas-Prioritarios)
+- [Nuevos objetivos y criterios de éxito](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Nuevos-Objetivos-y-criterios-de-éxito)
+- [Proceso descrito por el cliente](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Proceso-descrito-por-el-cliente)
