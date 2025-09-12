@@ -1,10 +1,4 @@
-# Proceso Actualizado
-
-El proceso descrito a continuación refleja la actualización solicitada por el cliente, incorporando **carga de datos históricos, prácticas libres, evaluación de resultados y la integración con Google Classroom**.  
-
----
-
-## 1. Carga de datos históricos
+# 1. Carga de datos históricos
 
 El **Administrador** enriquece la plataforma mediante la carga de información proveniente de dos fuentes:
 
@@ -16,7 +10,7 @@ Los datos válidos se almacenan en la base de datos y quedan disponibles para an
 
 ---
 
-## 2. Autoevaluación con preguntas "libres"
+# 2. Autoevaluación con preguntas "libres"
 
 Los **Docentes** gestionan el banco de preguntas y ahora pueden marcar ciertas preguntas como *"libres"*, asociándolas a etiquetas temáticas (por ejemplo: álgebra, funciones, probabilidades).  
 
@@ -27,7 +21,7 @@ Esto permite a cada estudiante reforzar áreas específicas según sus necesidad
 
 ---
 
-## 3. Evaluación de resultados
+# 3. Evaluación de resultados
 
 Toda la información recolectada de ensayos y prácticas alimenta el módulo de **Evaluación de Resultados**.  
 La **Plataforma** procesa los datos y genera:
@@ -40,7 +34,7 @@ De esta forma, los **Docentes** pueden identificar brechas en sus cursos y el **
 
 ---
 
-## 4. Integración con Google Classroom
+# 4. Integración con Google Classroom
 
 Con la integración de **Google Classroom**, los **Docentes** pueden conectar su cuenta institucional para:
 
@@ -53,4 +47,4 @@ En fases futuras, se contempla reflejar directamente en Classroom el estado de l
 
 ---
 
-## 5. Diagrama del proceso
+# 5. Diagrama del proceso
