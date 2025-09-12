@@ -1,4 +1,4 @@
-#Proceso descrito por el cliente
+# Proceso descrito por el cliente
 
 ## 1. Carga de datos históricos
 
