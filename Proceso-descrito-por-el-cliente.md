@@ -1,51 +1,31 @@
 # Proceso descrito por el cliente
 
-## 1. Carga de datos históricos
+## Descripción del Proceso Actualizado
 
-El **Administrador** enriquece la plataforma mediante la carga de información proveniente de dos fuentes:
+El proyecto consiste en el desarrollo de una plataforma web y móvil para la realización de ensayos online de la Prueba de Acceso a la Educación Superior (PAES), orientada a estudiantes de la red de colegios SIP. Su objetivo principal es entregar una herramienta robusta, accesible y escalable que permita a los estudiantes prepararse de manera efectiva, mientras los docentes realizan un seguimiento detallado del progreso académico.
 
-- Resultados oficiales de acceso a la educación superior desde la plataforma de **Datos Abiertos del Mineduc**.  
-- Resultados internos de ensayos aplicados en años anteriores en otras plataformas.  
+El proceso de desarrollo contempla las siguientes fases:
 
-La **Plataforma** valida el formato, elimina duplicados y registra posibles inconsistencias en una bitácora.  
-Los datos válidos se almacenan en la base de datos y quedan disponibles para análisis comparativos en reportes posteriores.  
+1. **Análisis de la infraestructura y contexto institucional**  
+   - Integración con los sistemas tecnológicos actuales de SIP, que incluyen Google Cloud (BigQuery, VM, Cloud Run), Google Workspace, Cisco Meraki y dispositivos ChromeOS.  
+   - Adaptación de la plataforma a una infraestructura que soporta más de 22.000 estudiantes y 1.100 docentes distribuidos en 17 colegios.
 
----
+2. **Implementación de la plataforma base**  
+   - Desarrollo de un sistema accesible y usable para que los estudiantes puedan rendir ensayos en línea sin dificultades técnicas.  
+   - Autenticación de usuarios e integración con APIs institucionales para el manejo seguro de la información.
 
-## 2. Autoevaluación con preguntas "libres"
+3. **Incorporación de nuevos requerimientos definidos por el cliente**  
+   - **Carga de datos históricos:** integración de resultados oficiales del Mineduc y de ensayos previos realizados en otras plataformas.  
+   - **Autoevaluación con preguntas libres:** posibilidad de que los estudiantes seleccionen preguntas del banco como “libres” para practicar contenidos específicos.  
+   - **Evaluación detallada de resultados:** generación de gráficos por tipo de pregunta, métricas de desempeño por ítem y reportes comparativos con datos históricos.  
+   - **Integración con Google Classroom:** sincronización de listas de alumnos y asignación de ensayos desde Classroom, permitiendo que los estudiantes respondan en la plataforma.
 
-Los **Docentes** gestionan el banco de preguntas y ahora pueden marcar ciertas preguntas como *"libres"*, asociándolas a etiquetas temáticas (por ejemplo: álgebra, funciones, probabilidades).  
+4. **Entrega y validación**  
+   - Pruebas de funcionamiento para garantizar la correcta operación de las integraciones y nuevas funcionalidades.  
+   - Validación de la escalabilidad del sistema para soportar múltiples usuarios concurrentes y futuras mejoras.  
+   - Aseguramiento de la experiencia de usuario con una interfaz intuitiva, eficiente y responsiva.
 
-A partir de esto, los **Estudiantes** pueden seleccionar etiquetas de interés y generar prácticas personalizadas.  
-La plataforma les entrega preguntas filtradas y, al finalizar la práctica, reciben un **resumen de desempeño** con aciertos, errores y tiempos de respuesta.  
-
-Esto permite a cada estudiante reforzar áreas específicas según sus necesidades.  
-
----
-
-## 3. Evaluación de resultados
-
-Toda la información recolectada de ensayos y prácticas alimenta el módulo de **Evaluación de Resultados**.  
-La **Plataforma** procesa los datos y genera:
-
-- **Gráficos por etiquetas**, que muestran desempeño en áreas temáticas específicas.  
-- **Análisis por pregunta**, que indica el porcentaje de respuestas correctas e incorrectas.  
-- **Tendencias históricas**, que comparan resultados actuales con datos de años anteriores.  
-
-De esta forma, los **Docentes** pueden identificar brechas en sus cursos y el **SIP** obtiene reportes globales del desempeño de toda la red.  
-
----
-
-## 4. Integración con Google Classroom
-
-Con la integración de **Google Classroom**, los **Docentes** pueden conectar su cuenta institucional para:
-
-1. **Sincronizar cursos y alumnos** automáticamente desde Classroom.  
-2. **Asignar ensayos** desde la plataforma a un curso importado de Classroom.  
-
-Los **Estudiantes** de ese curso ven el ensayo en su tablero y lo rinden dentro de la plataforma, evitando la gestión manual de listas por parte del docente.  
-
-En fases futuras, se contempla reflejar directamente en Classroom el estado de la entrega de los ensayos.  
+Este proceso actualizado garantiza que la plataforma no solo cumpla con los objetivos iniciales de preparación y seguimiento, sino que también incorpore nuevas funcionalidades que potencien la personalización del aprendizaje, la analítica de resultados y la integración con herramientas de uso cotidiano en la red de colegios SIP.
 
 ---
 
