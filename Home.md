@@ -11,3 +11,4 @@ Los elementos trabajados son los siguientes:
 - [SEMAT](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/SEMAT)
 - [Riesgos Identificados](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Riesgos-Identificados)
 - [Alphas-Prioritarios](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Alphas-Prioritarios)
+- [Nuevos Objetivos y criterios de éxito](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Nuevos-Objetivos-y-criterios-de-éxito)
