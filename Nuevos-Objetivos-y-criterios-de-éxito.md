@@ -1,4 +1,4 @@
-# Actualización de Objetivos y Criterios de Éxito – Proyecto Plataforma PAES SIP
+# Actualización de objetivos y criterios de éxito del proyecto
 
 ---
 
