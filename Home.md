@@ -12,5 +12,5 @@ Los elementos trabajados son los siguientes:
 - [Riesgos Identificados](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Riesgos-Identificados)
 - [Alphas Prioritarios](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Alphas-Prioritarios)
 - [Actualización de objetivos y criterios de éxito del proyecto](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Nuevos-Objetivos-y-criterios-de-éxito)
-- [Actores relevantes, Diagrama de Contexto, Modelo de Dominio]()
+- [Actores relevantes, Diagrama de Contexto, Modelo de Dominio](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Actores-relevantes,-Diagrama-de-Contexto,-Modelo-de-Dominio)
 - [Proceso descrito por el cliente](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Proceso-descrito-por-el-cliente)
