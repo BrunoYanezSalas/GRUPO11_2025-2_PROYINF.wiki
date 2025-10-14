@@ -1,6 +1,6 @@
 # Wiki Grupo 11
 
-Los elementos trabajados son los siguientes:
+# Hito 1:
 
 - [Objetivos y criterios de éxito](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Objetivos-y-criterios-de-éxito)
 - [Actores relevantes y Diagrama de contexto](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
