@@ -4,6 +4,8 @@
 
 - [Objetivos y criterios de éxito](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Objetivos-y-criterios-de-éxito)
 - [Actores relevantes y Diagrama de contexto](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
+
+## Hito 2:
 - [Modelo de dominio](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Modelo-de-dominio)
 - [Diagramas de secuencias](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Diagramas-de-secuencias)
 - [Servicios](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Servicios)
