@@ -1,7 +1,5 @@
 ## 1. Evaluación de Arquitectura
 
-A continuación, se identifican 3 *concerns* críticos del cliente (Red de Colegios SIP), su impacto en los atributos de calidad (basado en el paper de ATAM) y el análisis de nuestro diseño.
-
 ### Concern 1: Rendimiento (Performance) en Reportes
 
 * **Explicación del Concern:** El cliente (docentes) necesita que la plataforma provea **retroalimentación en tiempo real**. Si 100 estudiantes terminan un ensayo, el profesor debe poder generar los reportes estadísticos (promedios, % de correctas, etc.) de forma instantánea, idealmente en **menos de 10 segundos** (como se definió en la HU-6).
