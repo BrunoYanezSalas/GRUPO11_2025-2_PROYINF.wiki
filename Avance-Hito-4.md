@@ -83,7 +83,7 @@ Se aplicaron los siguientes cambios para abordar los problemas identificados:
   La implementación previa resultaba ineficiente y no escalable.
 
 * **Resultado:**
-  Tras optimizar las consultas SQL (añadiendo índices a las tablas `respuestas` y `alternativas`), el tiempo de generación del reporte para 100 estudiantes se redujo de 23 s a ~1.4 s, cumpliendo exitosamente el criterio de aceptación.
+  Tras optimizar las consultas SQL (añadiendo índices a las tablas respuestas y alternativas), el tiempo de generación del reporte para 100 estudiantes se redujo de 23 s a ~1.4 s, cumpliendo exitosamente el criterio de aceptación.
 
 ---
 
