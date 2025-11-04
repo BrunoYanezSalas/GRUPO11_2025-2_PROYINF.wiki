@@ -1,23 +1,51 @@
-## 1. Evaluación de Arquitectura
+# Concerns de Arquitectura del Proyecto
 
-### Concern 1: Rendimiento (Performance) en Reportes
+## Concern 1: Rendimiento (Performance) en Reportes
 
-* **Explicación del Concern:** El cliente (docentes) necesita que la plataforma provea **retroalimentación en tiempo real**. Si 100 estudiantes terminan un ensayo, el profesor debe poder generar los reportes estadísticos (promedios, % de correctas, etc.) de forma instantánea, idealmente en **menos de 10 segundos** (como se definió en la HU-6).
-***Impacto en la Arquitectura:** Este *concern* impacta el atributo de **Rendimiento** (Performance), específicamente la **Latencia** (tiempo de respuesta) y la gestión de **Carga** (mantener la respuesta bajo un uso concurrente). La decisión de arquitectura más afectada es cómo el **Backend (Node.js)** consulta y procesa los datos en **PostgreSQL** para generar los reportes.
-***Análisis y Riesgo:** El feedback del Hito 3 demostró que nuestro diseño **NO abordaba este concern**. La prueba **CP-14 (Generar reporte con 100 estudiantes) FALLÓ**, registrando un tiempo de carga de **23 segundos**. El **riesgo** era que la funcionalidad principal del sistema fuera inaceptable para el cliente en un entorno de producción.
-***Trade-off Identificado:** Se identificó un trade-off donde el equipo priorizó la **velocidad de entrega** (desarrollo funcional rápido de la HU-6) sobre la **optimización del rendimiento**, lo que generó deuda técnica y el fallo detectado.
+**Explicación del Concern:**
+El cliente (docentes) necesita que la plataforma entregue retroalimentación en *tiempo real*. Si 100 estudiantes terminan un ensayo, el profesor debe poder generar reportes estadísticos (promedios, porcentajes de corrección, etc.) de forma instantánea, idealmente en menos de **10 segundos** (según HU-6).
 
-### Concern 2: Modificabilidad y Extensibilidad
+**Impacto en la Arquitectura:**
+Afecta el atributo de **Rendimiento (Performance)**, especialmente la **Latencia** (tiempo de respuesta) y la **Gestión de Carga** (mantener la respuesta bajo uso concurrente).
+El diseño actual utiliza **Node.js (Backend)** y **PostgreSQL (Base de Datos)** para generar los reportes.
 
-* **Explicación del Concern:** La prueba PAES cambia (temarios, formatos). El cliente necesitará que la plataforma **se adapte a estos cambios** anualmente. Además, es previsible que los docentes soliciten **nuevos tipos de reportes** o funcionalidades pedagógicas que no se contemplaron en el diseño inicial.
-* **Impacto en la Arquitectura:** Impacta el atributo de **Modificabilidad**, que el paper de ATAM identifica como la preocupación más común. Esto justifica nuestra decisión de arquitectura de **desacoplar el Frontend (React) del Backend (Node.js)**. Permite modificar o agregar nuevas vistas en React sin alterar la lógica de negocio, y viceversa.
-* **Análisis y Riesgo:** Nuestro diseño **aborda bien este concern**. El uso de una API RESTful modular en Node.js permite la **extensibilidad** (agregar nuevos *endpoints* fácilmente). El riesgo principal recae en el **esquema de la base de datos (PostgreSQL)**; si es muy rígido, podría dificultar la adición de nuevos tipos de preguntas o métricas en el futuro.
+**Análisis y Riesgo:**
+El feedback del *Hito 3* mostró que el diseño **NO abordaba este concern**.
+La prueba **CP-14 (100 estudiantes)** falló, con un tiempo de carga de **23 segundos**.
+El riesgo es que el sistema sea inaceptable en entornos reales de producción.
 
-### Concern 3: Desplegabilidad (Deployability) y Mantenimiento
+**Trade-off Identificado:**
+Se priorizó la **velocidad de entrega** (desarrollo rápido de la HU-6) sobre la **optimización del rendimiento**, lo que generó deuda técnica y fallos detectados.
 
-* **Explicación del Concern:** El proyecto pasa de "prototipo" a "validación real". El cliente necesitará que las **correcciones de bugs o las nuevas funciones se desplieguen rápidamente** y de forma segura, idealmente sin interrumpir a los estudiantes que estén rindiendo un ensayo.
-* **Impacto en la Arquitectura:** Impacta el atributo de **Desplegabilidad** (Deployability), identificado en el paper de ATAM como una preocupación emergente clave. El objetivo es "reducir la complejidad y reducir los ciclos de despliegue y prueba".
-* **Análisis y Riesgo:** Nuestra arquitectura **aborda este concern** mediante el uso de **Docker y docker-compose**. Al "conteneurizar" cada servicio (React, Node, Postgres), aseguramos la consistencia entre los entornos de desarrollo y producción. Esta decisión reduce drásticamente la complejidad del despliegue y habilita la implementación de un pipeline de CI/CD (Integración Continua/Despliegue Continuo) en el futuro.
+---
+
+## Concern 2: Modificabilidad y Extensibilidad
+
+**Explicación del Concern:**
+La prueba PAES cambia temarios y formatos cada año. Por ello, la plataforma debe **adaptarse a cambios anuales** y permitir agregar **nuevos tipos de reportes** o funcionalidades no previstas en el diseño inicial.
+
+**Impacto en la Arquitectura:**
+Afecta el atributo de **Modificabilidad**, una preocupación común identificada por ATAM.
+Se justifica así la decisión de **desacoplar el Frontend (React)** del **Backend (Node.js)**, lo que permite modificar vistas sin alterar la lógica de negocio.
+
+**Análisis y Riesgo:**
+El diseño actual aborda bien este concern.
+El uso de una **API RESTful modular** en Node.js facilita la **extensibilidad** (agregar nuevos endpoints).
+El principal riesgo se encuentra en el **esquema de base de datos (PostgreSQL)**: si es muy rígido, puede dificultar la incorporación de nuevos tipos de preguntas o métricas.
+
+---
+
+## Concern 3: Desplegabilidad (Deployability) y Mantenimiento
+
+**Explicación del Concern:**
+Al pasar de “prototipo” a “validación real”, el cliente requiere que las **correcciones y nuevas funciones** se desplieguen **rápida y seguramente**, sin interrumpir el trabajo de los estudiantes.
+
+**Impacto en la Arquitectura:**
+Afecta el atributo de **Desplegabilidad**, cuyo objetivo es **reducir la complejidad y los riesgos del despliegue** y de las pruebas.
+
+**Análisis y Riesgo:**
+La arquitectura **aborda este concern** mediante el uso de **Docker** y **docker-compose**, que permiten “conteneurizar” cada servicio (React, Node, Postgres) y asegurar consistencia entre entornos de desarrollo y producción.
+Esta decisión además **reduce la complejidad del despliegue** y habilita la implementación futura de un pipeline de **CI/CD (Integración Continua / Despliegue Continuo)**.
 
 ---
 
