@@ -1,5 +1,3 @@
-Este documento presenta la **Evaluación de Arquitectura** de la "Plataforma digital de ensayos tipo PAES" y la **Iteración de HUs** realizada en base al feedback del Hito 3 y los *concerns* (preocupaciones) del cliente.
-
 ## 1. Evaluación de Arquitectura
 
 [cite_start]A continuación, se identifican 3 *concerns* críticos del cliente (Red de Colegios SIP), su impacto en los atributos de calidad (basado en el paper de ATAM) y el análisis de nuestro diseño.
