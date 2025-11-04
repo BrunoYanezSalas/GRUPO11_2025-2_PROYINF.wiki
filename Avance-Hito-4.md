@@ -1,5 +1,3 @@
-# Entrega Hito 4: Evaluación de Arquitectura e Iteración
-
 Este documento presenta la **Evaluación de Arquitectura** de la "Plataforma digital de ensayos tipo PAES" y la **Iteración de HUs** realizada en base al feedback del Hito 3 y los *concerns* (preocupaciones) del cliente.
 
 ## 1. Evaluación de Arquitectura
