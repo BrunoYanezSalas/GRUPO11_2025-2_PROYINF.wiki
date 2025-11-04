@@ -49,30 +49,58 @@ Esta decisión además **reduce la complejidad del despliegue** y habilita la im
 
 ---
 
-## 2. Iteración de HUs
+# Iteración de Historias de Usuario (HUs)
 
-Basado en la evaluación de arquitectura (punto 1) y el feedback del Hito 3, se realizaron las siguientes modificaciones:
-
-### Evaluación Hito 3
-
-El feedback del Hito 3 fue claro:
-1.  **Fallo Crítico (Rendimiento):** La HU-6 (Generar Reporte) **FALLÓ** su criterio de aceptación (CP-14), tardando **23 segundos** en lugar de los 10s requeridos.
-2.  **Pruebas Débiles:** Se indicó "Falta test de carga y estrés" y "Casos de prueba muy superficiales".
-
-### Modificaciones de Código y Artefactos
-
-[cite_start]Se realizaron las siguientes modificaciones para abordar el feedback:
-
-**1. Modificación de Código (Backend HU-6):**
-* **Acción:** Se **refactorizó el *endpoint* de la API (`/api/reportes/:idEnsayo`)** en el backend de Node.js.
-* **Rationale (Justificación):** El fallo del CP-14 demostró que la consulta de agregación a la base de datos PostgreSQL era un cuello de botella que violaba el *concern* de **Rendimiento**. La implementación anterior era ineficiente y no escalaba.
-* **Resultado:** Tras optimizar la consulta SQL (añadiendo los índices necesarios a las tablas de `respuestas` y `alternativas`), el tiempo de carga del reporte para 100 estudiantes **se redujo de 23 segundos a ~1.4 segundos**, cumpliendo exitosamente el criterio de aceptación.
-
-**2. Modificación de Artefactos (Pruebas HU-6):**
-* **Acción:** Se **actualizó el plan de pruebas** de la HU-6 y se implementaron nuevos scripts de prueba.
-* **Rationale (Justificación):** Se actuó sobre el feedback "Casos de prueba muy superficiales" y "Falta test de carga".
-* **Resultado:**
-    * Se añadieron **4 nuevos casos de prueba** funcionales para cubrir "caminos de error" (ej. "Generar reporte de ensayo sin estudiantes", "Generar reporte de ensayo aún no finalizado").
-    * Se implementó un **script de prueba de carga** (usando k6) que simula 100 usuarios concurrentes solicitando el reporte, validando formalmente la corrección de rendimiento implementada en el backend.
+Basado en la **evaluación de arquitectura** (punto 1) y el **feedback del Hito 3**, se realizaron las siguientes modificaciones al sistema.
 
 ---
+
+## Evaluación del Hito 3
+
+El feedback del Hito 3 fue concluyente:
+
+1. **Fallo Crítico (Rendimiento):**
+   La **HU-6 (Generar Reporte)** no cumplió con su criterio de aceptación (**CP-14**), registrando un tiempo de **23 segundos** en lugar de los **10 segundos requeridos**.
+
+2. **Pruebas Débiles:**
+   Se observó **falta de pruebas de carga y estrés**, además de **casos de prueba demasiado superficiales**.
+
+---
+
+## Modificaciones de Código y Artefactos
+
+Se aplicaron los siguientes cambios para abordar los problemas identificados:
+
+---
+
+### 1. Modificación de Código (Backend HU-6)
+
+* **Acción:**
+  Se **refactorizó el endpoint de la API** (`/api/reportes/:idEnsayo`) en el backend desarrollado con **Node.js**.
+
+* **Justificación (Rationale):**
+  El fallo del CP-14 evidenció que la consulta de agregación en **PostgreSQL** era un cuello de botella que comprometía el **concern de Rendimiento**.
+  La implementación previa resultaba ineficiente y no escalable.
+
+* **Resultado:**
+  Tras optimizar las consultas SQL (añadiendo índices a las tablas `respuestas` y `alternativas`), el tiempo de generación del reporte para 100 estudiantes se **redujo de 23 s a ~1.4 s**, cumpliendo exitosamente el criterio de aceptación.
+
+---
+
+### 2. Modificación de Artefactos (Pruebas HU-6)
+
+* **Acción:**
+  Se **actualizó el plan de pruebas** de la HU-6 e implementaron **nuevos scripts de prueba**.
+
+* **Justificación (Rationale):**
+  Se abordó el feedback que señalaba “casos de prueba muy superficiales” y “falta de test de carga”.
+
+* **Resultado:**
+
+  * Se añadieron **4 nuevos casos de prueba funcionales** que cubren escenarios de error (por ejemplo: “Generar reporte de ensayo sin estudiantes” o “Generar reporte de ensayo aún no finalizado”).
+  * Se implementó un **script de prueba de carga** (usando `k6`) que simula 100 usuarios concurrentes generando reportes, validando formalmente la corrección del rendimiento optimizado en el backend.
+
+---
+
+**Conclusión:**
+Las modificaciones permitieron eliminar el cuello de botella identificado, mejorar el rendimiento de la HU-6 y fortalecer la cobertura de pruebas, asegurando la estabilidad del sistema bajo carga.
