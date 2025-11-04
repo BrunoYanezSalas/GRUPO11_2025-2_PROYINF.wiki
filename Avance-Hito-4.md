@@ -1,6 +1,6 @@
 ## 1. Evaluación de Arquitectura
 
-[cite_start]A continuación, se identifican 3 *concerns* críticos del cliente (Red de Colegios SIP), su impacto en los atributos de calidad (basado en el paper de ATAM) y el análisis de nuestro diseño.
+A continuación, se identifican 3 *concerns* críticos del cliente (Red de Colegios SIP), su impacto en los atributos de calidad (basado en el paper de ATAM) y el análisis de nuestro diseño.
 
 ### Concern 1: Rendimiento (Performance) en Reportes
 
