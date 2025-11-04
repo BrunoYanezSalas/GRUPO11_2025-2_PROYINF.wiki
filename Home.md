@@ -22,3 +22,4 @@
 
 ## Hito 4:
 - [Avance Hito 4](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Avance-Hito-4)
+- [Avance Hito 4](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Riesgos)
