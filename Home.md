@@ -16,3 +16,9 @@
 - [Actualización de objetivos y criterios de éxito del proyecto](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Nuevos-Objetivos-y-criterios-de-éxito)
 - [Actores relevantes, Diagrama de Contexto, Modelo de Dominio](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
 - [Proceso descrito por el cliente](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Proceso-descrito-por-el-cliente)
+
+## Hito 3:
+- [Trabajo realizado en el Hito 3]()
+
+## Hito 4:
+- [Trabajo realizado en el Hito 4]()
