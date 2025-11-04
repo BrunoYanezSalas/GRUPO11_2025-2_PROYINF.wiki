@@ -1,28 +1,28 @@
 # Entrega Hito 4: Evaluación de Arquitectura e Iteración
 
-Este documento presenta la **Evaluación de Arquitectura** de la "Plataforma digital de ensayos tipo PAES" y la **Iteración de HUs** realizada en base al feedback del Hito 3 y los *concerns* (preocupaciones) del cliente[cite: 267].
+Este documento presenta la **Evaluación de Arquitectura** de la "Plataforma digital de ensayos tipo PAES" y la **Iteración de HUs** realizada en base al feedback del Hito 3 y los *concerns* (preocupaciones) del cliente.
 
 ## 1. Evaluación de Arquitectura
 
-[cite_start]A continuación, se identifican 3 *concerns* críticos del cliente (Red de Colegios SIP), su impacto en los atributos de calidad (basado en el paper de ATAM [cite: 1-258][cite_start]) y el análisis de nuestro diseño[cite: 275, 276, 277].
+[cite_start]A continuación, se identifican 3 *concerns* críticos del cliente (Red de Colegios SIP), su impacto en los atributos de calidad (basado en el paper de ATAM) y el análisis de nuestro diseño.
 
 ### Concern 1: Rendimiento (Performance) en Reportes
 
 * **Explicación del Concern:** El cliente (docentes) necesita que la plataforma provea **retroalimentación en tiempo real**. Si 100 estudiantes terminan un ensayo, el profesor debe poder generar los reportes estadísticos (promedios, % de correctas, etc.) de forma instantánea, idealmente en **menos de 10 segundos** (como se definió en la HU-6).
-* [cite_start]**Impacto en la Arquitectura:** Este *concern* impacta el atributo de **Rendimiento** (Performance), específicamente la **Latencia** [cite: 36, 139] (tiempo de respuesta) y la gestión de **Carga** (mantener la respuesta bajo un uso concurrente). La decisión de arquitectura más afectada es cómo el **Backend (Node.js)** consulta y procesa los datos en **PostgreSQL** para generar los reportes.
-* [cite_start]**Análisis y Riesgo:** El feedback del Hito 3 demostró que nuestro diseño **NO abordaba este concern**[cite: 277]. La prueba **CP-14 (Generar reporte con 100 estudiantes) FALLÓ**, registrando un tiempo de carga de **23 segundos**. El **riesgo** era que la funcionalidad principal del sistema fuera inaceptable para el cliente en un entorno de producción.
-* [cite_start]**Trade-off Identificado:** Se identificó un trade-off donde el equipo priorizó la **velocidad de entrega** (desarrollo funcional rápido de la HU-6) sobre la **optimización del rendimiento**, lo que generó deuda técnica [cite: 7] y el fallo detectado.
+***Impacto en la Arquitectura:** Este *concern* impacta el atributo de **Rendimiento** (Performance), específicamente la **Latencia** (tiempo de respuesta) y la gestión de **Carga** (mantener la respuesta bajo un uso concurrente). La decisión de arquitectura más afectada es cómo el **Backend (Node.js)** consulta y procesa los datos en **PostgreSQL** para generar los reportes.
+***Análisis y Riesgo:** El feedback del Hito 3 demostró que nuestro diseño **NO abordaba este concern**. La prueba **CP-14 (Generar reporte con 100 estudiantes) FALLÓ**, registrando un tiempo de carga de **23 segundos**. El **riesgo** era que la funcionalidad principal del sistema fuera inaceptable para el cliente en un entorno de producción.
+***Trade-off Identificado:** Se identificó un trade-off donde el equipo priorizó la **velocidad de entrega** (desarrollo funcional rápido de la HU-6) sobre la **optimización del rendimiento**, lo que generó deuda técnica y el fallo detectado.
 
 ### Concern 2: Modificabilidad y Extensibilidad
 
 * **Explicación del Concern:** La prueba PAES cambia (temarios, formatos). El cliente necesitará que la plataforma **se adapte a estos cambios** anualmente. Además, es previsible que los docentes soliciten **nuevos tipos de reportes** o funcionalidades pedagógicas que no se contemplaron en el diseño inicial.
-* [cite_start]**Impacto en la Arquitectura:** Impacta el atributo de **Modificabilidad** [cite: 31, 39][cite_start], que el paper de ATAM identifica como la preocupación más común[cite: 31]. Esto justifica nuestra decisión de arquitectura de **desacoplar el Frontend (React) del Backend (Node.js)**. Permite modificar o agregar nuevas vistas en React sin alterar la lógica de negocio, y viceversa.
+* **Impacto en la Arquitectura:** Impacta el atributo de **Modificabilidad**, que el paper de ATAM identifica como la preocupación más común. Esto justifica nuestra decisión de arquitectura de **desacoplar el Frontend (React) del Backend (Node.js)**. Permite modificar o agregar nuevas vistas en React sin alterar la lógica de negocio, y viceversa.
 * **Análisis y Riesgo:** Nuestro diseño **aborda bien este concern**. El uso de una API RESTful modular en Node.js permite la **extensibilidad** (agregar nuevos *endpoints* fácilmente). El riesgo principal recae en el **esquema de la base de datos (PostgreSQL)**; si es muy rígido, podría dificultar la adición de nuevos tipos de preguntas o métricas en el futuro.
 
 ### Concern 3: Desplegabilidad (Deployability) y Mantenimiento
 
 * **Explicación del Concern:** El proyecto pasa de "prototipo" a "validación real". El cliente necesitará que las **correcciones de bugs o las nuevas funciones se desplieguen rápidamente** y de forma segura, idealmente sin interrumpir a los estudiantes que estén rindiendo un ensayo.
-* [cite_start]**Impacto en la Arquitectura:** Impacta el atributo de **Desplegabilidad** (Deployability), identificado en el paper de ATAM como una preocupación emergente clave[cite: 132, 141]. [cite_start]El objetivo es "reducir la complejidad y reducir los ciclos de despliegue y prueba"[cite: 147].
+* **Impacto en la Arquitectura:** Impacta el atributo de **Desplegabilidad** (Deployability), identificado en el paper de ATAM como una preocupación emergente clave. El objetivo es "reducir la complejidad y reducir los ciclos de despliegue y prueba".
 * **Análisis y Riesgo:** Nuestra arquitectura **aborda este concern** mediante el uso de **Docker y docker-compose**. Al "conteneurizar" cada servicio (React, Node, Postgres), aseguramos la consistencia entre los entornos de desarrollo y producción. Esta decisión reduce drásticamente la complejidad del despliegue y habilita la implementación de un pipeline de CI/CD (Integración Continua/Despliegue Continuo) en el futuro.
 
 ---
@@ -39,7 +39,7 @@ El feedback del Hito 3 fue claro:
 
 ### Modificaciones de Código y Artefactos
 
-[cite_start]Se realizaron las siguientes modificaciones para abordar el feedback[cite: 283]:
+[cite_start]Se realizaron las siguientes modificaciones para abordar el feedback:
 
 **1. Modificación de Código (Backend HU-6):**
 * **Acción:** Se **refactorizó el *endpoint* de la API (`/api/reportes/:idEnsayo`)** en el backend de Node.js.
