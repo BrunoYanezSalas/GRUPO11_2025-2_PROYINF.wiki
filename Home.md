@@ -26,4 +26,4 @@
 ## Hito 5:
 - [Registro trabajo realizado](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Registro-trabajo-realizado)
 - [Re‐estimación de HU´s y story points](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Re‐estimación-de-HU´s-y-story-points)
-- [Inspecciones](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Re‐estimación-de-HU´s-y-story-points)
+- [Inspecciones](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/tree/main/inspections)
