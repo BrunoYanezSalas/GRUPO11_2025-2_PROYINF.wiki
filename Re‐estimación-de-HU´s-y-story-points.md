@@ -12,7 +12,7 @@ A continuación se detallan las diferencias entre la estimación anterior y la n
 | **3 SP** | Complejidad media, varias capas (UI + backend + BD). |
 | **5 SP** | Complejo, múltiples flujos, validaciones y pruebas. |
 | **8 SP** | Muy complejo, integraciones externas o alta incertidumbre. |
-| **13 SP** | Épica que debe dividirse. |
+| **13 SP** | Extremadamente alta que debe dividirse. |
 
 ---
 
