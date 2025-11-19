@@ -1,6 +1,4 @@
-# Hito 5: Validación y Despliegue Final
-
-## 1. Resumen del Hito
+## 1. Resumen Hito 5
 En esta entrega final, el equipo se enfocó en desplegar la aplicación en un entorno productivo, asegurar la calidad del código mediante análisis estático y validar la solución con usuarios reales para medir su usabilidad.
 
 ## 2. Validación con Usuarios
@@ -18,20 +16,12 @@ Para asegurar que la "Plataforma digital de ensayos PAES" cumple con las expecta
     * El gráfico de resultados se actualizó al instante.
     * Feedback negativo: El botón de salir es muy pequeño.
 
-### Evidencia
-*(Arrastra y suelta aquí las fotos que tomaste de tus amigos usando la app)*
-![Foto Usuario 1](link-de-la-foto-1)
-![Gráfico Encuesta](link-del-grafico-forms)
-
 ---
 
 ## 3. Calidad de Código y CI/CD
 
 * **Pipeline de CI/CD:** Se configuró GitHub Actions para ejecutar pruebas automáticas con cada push a la rama main.
-* **Análisis Estático (SonarCloud):**
-    * *(Pide a tu compañero la captura de SonarCloud y pégala aquí)*.
-
+* **Análisis Estático (SonarCloud):** Las fotos se encuentran en otro enlace el cual se encuentra en la wiki como "Fotos inspecciones"
 ## 4. Gestión del Proyecto (Re-estimación)
-*(Esta sección corresponde a la gestión de HUs)*
 
 * **Evolución del Burndown Chart:** Se ajustaron los Story Points de las historias finales basándonos en la velocidad real del equipo medida en el Hito 
