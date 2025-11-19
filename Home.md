@@ -25,5 +25,5 @@
 
 ## Hito 5:
 - [asdasd](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Avance-Hito-5)
-- [holahola](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/holahola)
+- [Re‐estimación de HU´s y story points](https://github.com/BrunoYanezSalas/GRUPO11_2025-2_PROYINF/wiki/Re‐estimación-de-HU´s-y-story-points)
 
